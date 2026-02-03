@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nome": "Calabresa",
+    "preco": 35,
+    "img": "/pizzas/calabresa.png",
+    "tamanhos": ["Pequena", "Média", "Grande"],
+    "categoria": "salgada"
+  },
+  {
+    "id": 2,
+    "nome": "Mussarela",
+    "preco": 30,
+    "img": "/pizzas/mussarela.jpg",
+    "tamanhos": ["Pequena", "Média", "Grande"],
+    "categoria": "salgada"
+  },
+  {
+    "id": 3,
+    "nome": "Portuguesa",
+    "preco": 40,
+    "img": "/pizzas/portuguesa.jpg",
+    "tamanhos": ["Pequena", "Média", "Grande"],
+    "categoria": "salgada"
+  },
+  {
+    "id": 4,
+    "nome": "Frango com Catupiry",
+    "preco": 42,
+    "img": "/pizzas/frango.webp",
+    "tamanhos": ["Pequena", "Média", "Grande"],
+    "categoria": "salgada"
+  },
+  {
+    "id": 5,
+    "nome": "Quatro Queijos",
+    "preco": 45,
+    "img": "/pizzas/quatro-queijos.avif",
+    "tamanhos": ["Pequena","Média", "Grande"],
+    "categoria": "salgada"
+  },
+  {
+    "id": 6,
+    "nome": "Chocolate",
+    "preco": 38,
+    "img": "/pizzas/chocolate.jpg",
+    "tamanhos": ["Pequena","Média", "Grande"],
+    "categoria": "doce"
+  },
+  {
+    "id": 7,
+    "nome": "Chocolate com Morango",
+    "preco": 42,
+    "img": "/pizzas/chocolateMorango.jpg",
+    "tamanhos": ["Pequena","Média", "Grande"],
+    "categoria": "doce"
+  },
+  {
+    "id": 8,
+    "nome": "Banana com Canela",
+    "preco": 36,
+    "img": "/pizzas/banana.png",
+    "tamanhos": ["Pequena","Média", "Grande"],
+    "categoria": "doce"
+  }
+]

@@ -1,0 +1,30 @@
+.banner {
+  background-image: url("/pizza-banner.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner h1 {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.preco {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #b22222;
+}
